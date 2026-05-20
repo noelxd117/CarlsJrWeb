@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carl's Jr App</title>
+
+    <link rel="stylesheet" href="css/styles.css"></head>
+<body>
+    
+    <div class="container">
+
+        <!-- PANEL IZQUIERDO -->
+        <div class="sidebar">
+
+            <h1>Carl's Jr</h1>
+
+            <label>Tipo de compra</label>
+            <select id="cmbTipoCompra">
+                <option value="individual">Individual</option>
+                <option value="combo">Combo</option>
+            </select>
+
+            <label>Hamburguesa</label>
+            <select id="cmbHamburguesa">
+                <option>Famous Star</option>
+                <option>Western Bacon</option>
+                <option>Super Star</option>
+            </select>
+
+            <label>Papas</label>
+            <select id="cmbPapas">
+                <option>Sin papas</option>
+                <option>Papas Francesa</option>
+                <option>Papas Crisscut</option>
+                <option>Papas Curly</option>
+            </select>
+
+            <label>Bebida</label>
+            <select id="cmbBebida">
+                <option>Sin bebida</option>
+                <option>Refresco chico</option>
+                <option>Refresco mediano</option>
+                <option>Refresco grande</option>
+            </select>
+
+            <label>Entrega</label>
+            <select id="cmbEntrega">
+                <option>En restaurante</option>
+                <option>Para llevar</option>
+                <option>Drive Thru</option>
+            </select>
+
+            <div class="groupbox">
+                <h3>Agregar extras</h3>
+
+                <label><input type="checkbox" id="chkQueso"> Extra queso</label>
+                <label><input type="checkbox" id="chkTocino"> Tocino</label>
+                <label><input type="checkbox" id="chkJalapenos"> Jalapeños</label>
+                <label><input type="checkbox" id="chkGuacamole"> Guacamole</label>
+                <label><input type="checkbox" id="chkAros"> Aros cebolla</label>
+            </div>
+
+            <div class="groupbox">
+                <h3>Quitar ingredientes</h3>
+
+                <label><input type="checkbox" id="chkSinCebolla"> Sin cebolla</label>
+                <label><input type="checkbox" id="chkSinTomate"> Sin tomate</label>
+                <label><input type="checkbox" id="chkSinPepinillos"> Sin pepinillos</label>
+            </div>
+
+        </div>
+
+        <!-- PANEL CENTRAL -->
+        <div class="preview">
+
+            <div class="card-preview">
+
+                <h2>Vista previa</h2>
+
+                <img id="imgHamburguesa" src="" alt="">
+                <img id="imgPapas" src="" alt="">
+                <img id="imgBebida" src="" alt="">
+
+                <div class="estado-box">
+                    Estado:
+                    <span id="lblEstado">Sin pedido</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PANEL DERECHO -->
+        <div class="receipt">
+
+            <h2>Recibo</h2>
+
+            <textarea id="txtResumen" readonly></textarea>
+
+            <h3 id="lblTotal">Total: $0</h3>
+
+            <button id="btnGenerar">Generar pedido</button>
+
+            <button id="btnPDF" disabled>
+                Descargar PDF
+            </button>
+            
+            <button id="btnLimpiar">
+                Limpiar
+            </button>
+
+        </div>
+
+    </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
