@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\js",
+    "\\js\\abstractfactory",
+    "\\js\\bridge",
+    "\\js\\decorators",
+    "\\js\\models",
+    "\\js\\services",
+    "\\js\\state"
+  ],
+  "SelectedNode": "\\js\\models\\FamousStar.js",
+  "PreviewInSolutionExplorer": false
+}

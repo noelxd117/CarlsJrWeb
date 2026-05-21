@@ -136,3 +136,9 @@ body{
 .receipt button:hover{
     background:#d8a500;
 }
+
+#btnGenerar,
+#btnLimpiar,
+#btnPDF {
+    font-size: 20px;
+}
